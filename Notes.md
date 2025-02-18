@@ -1,0 +1,1 @@
+- card pools will be rather small for now, to focus on making gameplay tighter and decks a little more predictable
